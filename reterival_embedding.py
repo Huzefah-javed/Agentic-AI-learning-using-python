@@ -7,7 +7,7 @@ import json
 config = dotenv_values(".env")
 client = genai.Client(api_key=config["AI_KEY"])
 
-reader = PdfReader("a.pdf")
+reader = PdfReader("Huzefa_Profile.pdf")
 
 dataList = []
 
